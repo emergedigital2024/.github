@@ -1,6 +1,6 @@
 # Engineering at Emerge Digital
 
-[Emerge Digital](https://emergedigital.com/) is a digital agency based in Dubai. We build AI agents, CRM integrations and online stores for teams in the UAE and Australia. Our engineers work alongside the people who answer calls, manage orders and serve customers in the field.
+At [Emerge Digital](https://emergedigital.com/), our engineers work alongside the teams who answer calls, manage orders and visit customers. Together we decide which tasks to automate, which decisions need a person and how to measure the results.
 
 [Explore our work](https://emergedigital.com/case-studies/) · [Talk to our team](https://emergedigital.com/contact/) · [LinkedIn](https://www.linkedin.com/company/emerge-digital-ae/)
 
@@ -21,7 +21,7 @@ A TypeScript connector for Cloudflare OS that lets an agent read Twenty CRM reco
 ## Platforms
 
 - **[VaultOS](https://emergedigital.com/platforms/vaultos/)** helps teams find answers in their own documents. Each answer cites its sources, and the system runs in the customer's Google Cloud environment.
-- **[Vela](https://emergedigital.com/platforms/vela/)** shows clients and delivery teams what shipped, what it cost and which business outcomes changed. The public demo uses sample data.
+- **[Vela](https://emergedigital.com/platforms/vela/)** shows clients and delivery teams what shipped, how much it cost and how key business metrics changed. [Take the guided tour](https://emergedigital.com/platforms/vela/guide/) with sample data.
 
 ## Client work
 
